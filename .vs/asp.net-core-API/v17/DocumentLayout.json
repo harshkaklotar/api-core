@@ -1,0 +1,86 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ASP.NET\\asp.net-core-API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1E4EFCB0-370C-49F5-9AE1-15D7E68B52E2}|asp.net-core-API\\asp.net-core-API.csproj|d:\\asp.net\\asp.net-core-api\\asp.net-core-api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E4EFCB0-370C-49F5-9AE1-15D7E68B52E2}|asp.net-core-API\\asp.net-core-API.csproj|solutionrelative:asp.net-core-api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E4EFCB0-370C-49F5-9AE1-15D7E68B52E2}|asp.net-core-API\\asp.net-core-API.csproj|d:\\asp.net\\asp.net-core-api\\asp.net-core-api\\controllers\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E4EFCB0-370C-49F5-9AE1-15D7E68B52E2}|asp.net-core-API\\asp.net-core-API.csproj|solutionrelative:asp.net-core-api\\controllers\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E4EFCB0-370C-49F5-9AE1-15D7E68B52E2}|asp.net-core-API\\asp.net-core-API.csproj|d:\\asp.net\\asp.net-core-api\\asp.net-core-api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E4EFCB0-370C-49F5-9AE1-15D7E68B52E2}|asp.net-core-API\\asp.net-core-API.csproj|solutionrelative:asp.net-core-api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E4EFCB0-370C-49F5-9AE1-15D7E68B52E2}|asp.net-core-API\\asp.net-core-API.csproj|d:\\asp.net\\asp.net-core-api\\asp.net-core-api\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E4EFCB0-370C-49F5-9AE1-15D7E68B52E2}|asp.net-core-API\\asp.net-core-API.csproj|solutionrelative:asp.net-core-api\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Users.cs",
+              "DocumentMoniker": "D:\\ASP.NET\\asp.net-core-API\\asp.net-core-API\\Controllers\\Users.cs",
+              "RelativeDocumentMoniker": "asp.net-core-API\\Controllers\\Users.cs",
+              "ToolTip": "D:\\ASP.NET\\asp.net-core-API\\asp.net-core-API\\Controllers\\Users.cs",
+              "RelativeToolTip": "asp.net-core-API\\Controllers\\Users.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T01:18:48.862Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "D:\\ASP.NET\\asp.net-core-API\\asp.net-core-API\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "asp.net-core-API\\WeatherForecast.cs",
+              "ToolTip": "D:\\ASP.NET\\asp.net-core-API\\asp.net-core-API\\WeatherForecast.cs",
+              "RelativeToolTip": "asp.net-core-API\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T07:31:40.458Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\ASP.NET\\asp.net-core-API\\asp.net-core-API\\Program.cs",
+              "RelativeDocumentMoniker": "asp.net-core-API\\Program.cs",
+              "ToolTip": "D:\\ASP.NET\\asp.net-core-API\\asp.net-core-API\\Program.cs",
+              "RelativeToolTip": "asp.net-core-API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T15:00:32.49Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "D:\\ASP.NET\\asp.net-core-API\\asp.net-core-API\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "asp.net-core-API\\Controllers\\UserController.cs",
+              "ToolTip": "D:\\ASP.NET\\asp.net-core-API\\asp.net-core-API\\Controllers\\UserController.cs",
+              "RelativeToolTip": "asp.net-core-API\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAH8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T13:01:27.113Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

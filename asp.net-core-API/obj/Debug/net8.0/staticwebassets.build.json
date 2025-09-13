@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "jrjzQ6lDZdi89ZcPLRvEmwdHTwgv8Q8UiMChw+RWAnQ=",
+  "Source": "asp.net-core-API",
+  "BasePath": "_content/asp.net-core-API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
